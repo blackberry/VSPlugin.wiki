@@ -23,7 +23,7 @@ _Note:_ If minimum requirements to submit an issue are not fulfilled, the issue 
 
 ## Analyzing and Scheduling Issues (Development, the Test team, Product and Project Management)
 
-1.	During Issue assessment, the Development, Product, and Test teams will discuss and set the initial priority level (P1, P2, P3)
+1.	During Issue assessment, the Development, Product, and Test teams will discuss and set the initial priority level ([P1, P2, P3](https://github.com/blackberry/VSPlugin/wiki/Label-Index))
 2.	Depending on the priority, the Issue can be:
 
 * Assigned to Development for resolution
