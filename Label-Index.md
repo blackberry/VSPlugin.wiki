@@ -43,6 +43,7 @@ Indicates that the issue raised is not considered a bug by the VS team
 Marks an issue that has been tested and is not able to be reproduced
 
 **P1**
+
 Marks an issue that would severely impact the use of Visual Studio (e.g. crashing, loss of user data)
 
 **P2**
