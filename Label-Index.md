@@ -1,4 +1,3 @@
-
 **Issue**   
 Identifies any software defect that affects the running or quality of the product. Anyone with access to the GitHub repository can create Bugs, but only the Test team should close the bugs. We can't enforce this via software but issues not closed by the Test team will be re-opened.
 
