@@ -29,4 +29,6 @@ The Development team will ensure that any inquiries submitted will be acknowledg
 
 Agile planning allows a software team to prepare for the unpredictability surrounding the goal of software development. In terms of planning, there are short work sequences known as sprints. The Development team holds weekly sprint planning meetings that fall on a Friday. A sprint lasts one week and begins and ends on Saturdays. Sprints are denoted by the end date of the sprint and are also given a numeric value, starting from Sprint 1.
 
+***
+
 ### [Looking for our roadmap?](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F)
