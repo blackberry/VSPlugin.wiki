@@ -35,8 +35,8 @@ _Note:_ If minimum requirements to submit an issue are not fulfilled, the issue 
 ## Fixing Issues (Development)
 
 1. When the Issue is created, the Development team needs to verify that the Issue is reproducible, working with the Test team if necessary. If the Issue is not reproducible, the Not Reproducible label is applied.
-1. When the Development team has finished coding, and completed unit testing and integration of the fix, the Test team may be asked to verify the Issue. As this is NOT a BlackBerry official release, the Issue cannot be marked Completed. This testing is intended to catch Verification Failed issues.
-1. When the Issue is fixed to the satisfaction of the Development team, a pull request is issued and the fix merged into the Next branch of code (see Branch Definitions) (add a link to the contributor pages)
+1. When the Development team has finished coding, and completed unit testing and integration of the fix, the Test team may be asked to verify the Issue. As this is NOT a Blac[see Branch Definitions](https://github.com/blackberry/VSPlugin/wiki/Branch-Definitions)kBerry official release, the Issue cannot be marked Completed. This testing is intended to catch Verification Failed issues.
+1. When the Issue is fixed to the satisfaction of the Development team, a pull request is issued and the fix merged into the Next branch of code ([see Branch Definitions](https://github.com/blackberry/VSPlugin/wiki/Branch-Definitions))
 1. A new BlackBerry official release can be generated creating a new installer with the fixes included. The included Issues are marked with the Completed label.
 1. The Completed label indicates to the Test team that the Issue is ready for verification. The Issue will also be assigned to the Test team lead. 
 
