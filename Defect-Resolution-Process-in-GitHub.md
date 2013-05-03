@@ -14,9 +14,10 @@ _You must be signed in before you can submit an Issue._
   * Actual behavior
   * User environment (OS version, device type, device OS version)
 
- Optional:
-   * Project files (if possible)
-1. Click Submit new issue
+ Optional:  
+   * Project files (if possible)  
+<br>
+4. Click Submit new issue
 
 
 _Note:_ If minimum requirements to submit an issue are not fulfilled, the issue will be sent back to the Originator to properly fill out missing information.
