@@ -8,6 +8,8 @@
 * The backlog contains everything that the team has knowledge of and will eventually complete. The backlog is reviewed during sprint planning and items are selected to be prioritized and completed for the sprint. 
 * Triage items are reviewed during weekly sprint meetings and are assigned to team members in the form of tasks. These items may be put into the backlog for future consideration. 
 
+***
+
 ###[Home](https://github.com/blackberry/VSPlugin/wiki) | [Deliverables](https://github.com/blackberry/VSPlugin/wiki/Deliverables)
 
 
