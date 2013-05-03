@@ -11,12 +11,15 @@ _You must be signed in before you can submit an Issue._
   * Visual Studio Version
   * Steps to reproduce
   * Expected behavior
-* Actual behavior
+  * Actual behavior
   * User environment (OS version, device type, device OS version)
 
  Optional:
-  * Project files (if possible)  
- 
+   * Project files (if possible)
+
+
+
+
 1. Click Submit new issue
 
 
