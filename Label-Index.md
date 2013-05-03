@@ -20,7 +20,7 @@ Identifies a large user story that would take a significant time to complete. (e
 Marks an issue that is not in the Visual Studio plug-in but found in dependent software
 
 **In Progress**  
-Marks a task has been assigned to a user and is in the process of being completed
+Marks a task has been assigned to a member of the Development team and is in the process of being completed
 
 **Known Issue (internal use only)**  
 Marks an issue that should be included into the official release notes/known issues list 
@@ -50,7 +50,7 @@ Marks a bug that cannot be reproduced. It can also be used to label an old task,
 Marks an issue that Contributors suggest that we should add to our backlog
 
 **Task**  
-Used by development and the Test team to break down User Stories into manageable units of work for tracking purposes. Tasks should either be closed by the task owner when they have completed the task, or re-assigned when the task needs to be handled by someone else. 
+Used by the Development team and the Test team to break down User Stories into manageable units of work for tracking purposes. Tasks should either be closed by the task owner when they have completed the task, or re-assigned when the task needs to be handled by someone else. 
 
 **Tech (internal use only)**  
 Used for tasks that require no testing from the Test team or tasks that can only be tested by the Development team
