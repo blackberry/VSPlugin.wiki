@@ -6,4 +6,4 @@ A release includes new functionality above and beyond the previous release that 
 
 BlackBerry will provide external developers with a build script that can be used to build the Visual Studio plug-in using the source in GitHub. (add link to Dave’s document)
 
-### [Looking for our roadmap?](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F/_edit) | [Home](https://github.com/blackberry/VSPlugin/wiki) | (https://github.com/blackberry/VSPlugin/wiki)[Prodcut Issues](https://github.com/blackberry/VSPlugin/wiki/Product-Issues)
+### [Looking for our roadmap?](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F/_edit) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Product Issues](https://github.com/blackberry/VSPlugin/wiki/Product-Issues)
