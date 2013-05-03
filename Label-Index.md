@@ -66,3 +66,6 @@ Identifies an issue that the Test team has tested and has passed the criteria
 
 **Verification Failed**  
 Identifies an issue that the Test team has tested item and has failed the criteria; the item needs to be returned to development 
+
+***
+### [Defect Resolution Process in GitHub ](https://github.com/blackberry/VSPlugin/wiki/Defect-Resolution-Process-in-GitHub) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Branch Definitions ](https://github.com/blackberry/VSPlugin/wiki/Branch-Definitions)
