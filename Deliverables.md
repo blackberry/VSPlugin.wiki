@@ -10,4 +10,4 @@ BlackBerry will provide external developers with a build script that can be used
 ***
 
 
-### [Looking for our roadmap?](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F/_edit) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Product Issues](https://github.com/blackberry/VSPlugin/wiki/Product-Issues)
+### [Looking for our roadmap? ](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Product Issues](https://github.com/blackberry/VSPlugin/wiki/Product-Issues)
