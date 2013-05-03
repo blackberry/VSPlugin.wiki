@@ -4,7 +4,7 @@ A release includes new functionality above and beyond the previous release that 
 
 ## Open Source build
 
-BlackBerry will provide external developers with a build script that can be used to build the Visual Studio plug-in using the source in GitHub. (Please see our [Contributor](https://github.com/blackberry/VSPlugin/blob/next/README.md)page for more details)
+BlackBerry will provide external developers with a build script that can be used to build the Visual Studio plug-in using the source in GitHub. (Please see our [Contributor](https://github.com/blackberry/VSPlugin/blob/next/README.md) page for more details)
 
 
 ***
