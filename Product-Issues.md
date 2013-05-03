@@ -22,3 +22,7 @@ Input from contributors in regards to new feature requests. The suggestion will 
 **Tasks**
 
 The Development and the Test teams use tasks to break down User Stories into manageable units of work. Tasks should either be closed by the assigned user when the task has been completed, or re-assigned when the task needs to be handled by someone else. This is an internal function that is only to be used by the Development team. 
+
+***
+
+### [Deliverables](https://github.com/blackberry/VSPlugin/wiki/Deliverables) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Defect Resolution Process in GitHub ](https://github.com/blackberry/VSPlugin/wiki/Defect-Resolution-Process-in-GitHub)
