@@ -47,3 +47,6 @@ _Note:_ If minimum requirements to submit an issue are not fulfilled, the issue 
 1. If an Issue passes verification, the Issue is closed. 
 
 _Note:_ To keep all communication related to an Issue together, use the comment section of the specific Issue. 
+
+***
+[Product Issues](https://github.com/blackberry/VSPlugin/wiki/Product-Issues) | [Home](https://github.com/blackberry/VSPlugin/wiki) | [Label Index](https://github.com/blackberry/VSPlugin/wiki/Label-Index)
