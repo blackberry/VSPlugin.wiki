@@ -16,10 +16,6 @@ _You must be signed in before you can submit an Issue._
 
  Optional:
    * Project files (if possible)
-
-
-
-
 1. Click Submit new issue
 
 
