@@ -57,5 +57,63 @@ The testing environment for MS Visual Studio 2010 consists of:
 
 **Table 1: OS and device configurations**
 
-|           | PlayBook Devices  | PlayBook Simulator  | Z10 Devices  | Z10 Simulator  | Q10 Devices  | Q10 Simulator  | Q5 Devices |
-|:---------:|:-----:| :----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+<table>
+<tr>
+<td rowspan="2"><center><strong>OS</strong></center></td>
+<td width='90%' colspan="7"><center><strong>Device</strong></center></td>
+</tr>
+<tr>
+<td><center><strong>PlayBook Devices</strong></center></td>
+<td><center><strong>PlayBook Simulator</strong></center></td>
+<td><center><strong>Z10 Devices</strong></center></td>
+<td><center><strong>Z10 Simulator</strong></center></td>
+<td><center><strong>Q10 Devices</strong></center></td>
+<td><center><strong>Q10 Simulator</strong></center></td>
+<td><center><strong>Q5 Devices</strong></center></td>
+</tr>
+<tr bgcolor="#FFFFFF"> 
+<td>Win 8-64</td>
+<td><center>N/A</center></td>
+<td><center>N/A</center></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr bgcolor="#FFFFFF"> 
+<td>Win 7-64</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Win 7-32</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+“N/A” indicates that the OS is not applicable to the device configuration.
+
+Note: There are several different versions of the PlayBook, Z10, Q10, and Q5 devices. Devices must be tested for different features, markets, and carriers. 
+
+When formal testing on a BlackBerry certified build is done, the focus is on:
+* Issue verification
+* New Feature testing (and adding any required test cases)
+* Regression testing
+
+### Regression Testing
+Regression testing must consist of a minimum of Sanity testing on each of the OS and Device configurations listed in Table 1: OS and device configurations and at least one full regression cycle on one of the OS and Device configurations.
+
+### Release
+If there are no [P1](https://github.com/blackberry/VSPlugin/wiki/Label-Index) or [P2](https://github.com/blackberry/VSPlugin/wiki/Label-Index) issues open on the build under testing, then the testing for each OS and Device configurations passes and the Test Team will positively recommend the release of the build. Once all the required BlackBerry teams have contributed their recommendations, a senior BlackBerry executive will sign off, and the build will be posted externally.
