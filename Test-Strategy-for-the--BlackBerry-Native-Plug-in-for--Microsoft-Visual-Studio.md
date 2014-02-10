@@ -1,6 +1,6 @@
 ### Purpose
 To define the process for testing features in the BlackBerry Native Plug-in for Microsoft Visual Studio
-Audience
+### Audience
 Developers who use the open source project and may want to contribute to the project
 ### Test deliverables
 * Test cases
