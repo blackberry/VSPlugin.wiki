@@ -9,16 +9,16 @@ Developers who use the open source project and may want to contribute to the pro
 * Recommendation for release
 
 ### Product requirements management process
-See [“Looking for our roadmap?”](https://github.com/blackberry/VSPlugin/wiki/Looking-for-our-roadmap%3F) section. 
+See [Tracking issues](https://github.com/blackberry/VSPlugin/wiki/Tracking-issues) 
 
 ### Project deliverables
-Stand alone Windows installer for Windows as an executable file which conducts installation of all required dependencies and allows user to set all required settings.
+Standalone Windows installer for Windows as an executable file that conducts installation of all required dependencies and allows the user to set all required settings.
 
 ### Test entry criteria
-* BlackBerry Official Release build 
+* BlackBerry official release build 
 * Development team testing of build completed
 * Development team testing results posted 
-* Release Notes (listing new functionality, issue fixes, known limitations) issued
+* Release notes issued(listing new functionality, fixed issues, known issues, known limitations)
 
 ### Test exit criteria
 Prior to release to external test users, all planned testing will be completed and the defect status must comply with the following: 
@@ -33,7 +33,7 @@ Prior to release to external test users, all planned testing will be completed a
 An email is sent to internal BlackBerry stakeholders with a link to a summary of the testing results.
 
 ### Assumptions
-The plug-in is supported and tested only on Microsoft Visual Studio 2010 (with the latest service packs) running Windows 7 and 8.
+The plug-in is supported and tested only on Microsoft Visual Studio 2012 and 2013 running Windows 7 and 8.1.
 
 ### Dependencies
 This project relies on Microsoft Visual Studio and its underlying structure (like GDB) for its operation. Some issues are beyond the scope of this project to fix and may require a patch or update from Microsoft at some point in the future.
@@ -116,4 +116,4 @@ When formal testing on a BlackBerry certified build is done, the focus is on:
 Regression testing must consist of a minimum of Sanity testing on each of the OS and Device configurations listed in Table 1: OS and device configurations and at least one full regression cycle on one of the OS and Device configurations.
 
 ### Release
-If there are no [P1](https://github.com/blackberry/VSPlugin/wiki/Label-Index) or [P2](https://github.com/blackberry/VSPlugin/wiki/Label-Index) issues open on the build under testing, then the testing for each OS and Device configurations passes and the Test Team will positively recommend the release of the build. Once all the required BlackBerry teams have contributed their recommendations, a senior BlackBerry executive will sign off, and the build will be posted externally.
+If there are no [P1](https://github.com/blackberry/VSPlugin/wiki/Label-index) or [P2](https://github.com/blackberry/VSPlugin/wiki/Label-index) issues open on the build under testing, then the testing for each OS and device configuration passes and the test team recommends the release of the build. When all the required BlackBerry teams have contributed their recommendations, a senior BlackBerry executive signs off, and the build is posted externally.
