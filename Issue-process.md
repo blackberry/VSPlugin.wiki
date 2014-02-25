@@ -48,4 +48,4 @@ The following are reasons to close an issue:
 * The issue is Recommended Closure. This may be because an issue is a duplicate of an existing issue or there is a user error.
 * The issue is No Intent to Fix. This may be because there is an issue that the Development team and Product Management have acknowledged, but do not feel is critical enough to fix.
 
-[See Tracking issues](https://github.com/blackberry/VSPlugin/wiki/Tracking issues%3F)
+[See Tracking issues](https://github.com/blackberry/VSPlugin/wiki/Tracking-issues)
