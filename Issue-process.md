@@ -32,7 +32,7 @@ The Development, Product, and Test teams assess each issue and, based on the ass
 * Assigned to Development for resolution
 * Placed in the backlog for future consideration
 
-If the issue is a duplicate of an existing issue, the Duplicate label is applied and the issue is closed. [(See Label index)](https://github.com/blackberry/VSPlugin/wiki/Label index%3F)
+If the issue is a duplicate of an existing issue, the Duplicate label is applied and the issue is closed. [(See Label index)](https://github.com/blackberry/VSPlugin/wiki/Label-index)
 
 ## Fixing and testing issues
 
