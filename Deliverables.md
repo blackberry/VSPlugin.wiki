@@ -1,6 +1,6 @@
 ## BlackBerry official release
 
-A release includes new functionality above and beyond the previous release that was planned with BlackBerry Product Management. These builds are fully tested and approved by BlackBerry for release. Example - [VSPluginInstaller_1.0.exe](http://developer.blackberry.com/native/download/) 
+A BlackBerry official release includes new functionality since the previous release. These builds are fully tested and approved by BlackBerry for release. See [the Download page](http://developer.blackberry.com/native/download/) 
 
 ## Open Source build
 
