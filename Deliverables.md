@@ -1,6 +1,6 @@
 ## BlackBerry official release
 
-A BlackBerry official release includes new functionality since the previous release. These builds are fully tested and approved by BlackBerry for release. See [the Downloads page](http://developer.blackberry.com/native/download/) 
+A BlackBerry official release includes new functionality since the previous release. These builds are fully tested and approved by BlackBerry for release. See the [Downloads page](http://developer.blackberry.com/native/download/) 
 
 ## Open Source build
 
