@@ -25,4 +25,4 @@ Agile planning allows a software team to prepare for the unpredictability surrou
 
 ***
 
-### [Issue process](https://github.com/blackberry/VSPlugin/wiki/Issue process%3F)
+### [Issue process](https://github.com/blackberry/VSPlugin/wiki/Issue-process%3F)
