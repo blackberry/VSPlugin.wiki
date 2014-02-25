@@ -10,6 +10,3 @@ The next branch contains the latest working release (possibly unstable) of the s
 
 A feature branches contain the code changes required to implement specific features or issues being worked on for the next release (unstable) These branches are denoted by the following naming scheme in the repository (next-### where ### is the related Issue number). When implementation is complete the branch is unit and integration tested and then merged into the ‘next’ branch.
 
-
-***
-### [Label Index ](https://github.com/blackberry/VSPlugin/wiki/Label-Index) | [Home](https://github.com/blackberry/VSPlugin/wiki)
