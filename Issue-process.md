@@ -15,7 +15,7 @@ To create an issue:
 
 Minimum requirements that must be provided:
 * Software version of
-   * BlackBerry 10 Native Plug-in for Microsoft Visual Studio
+   * BlackBerry Native Plug-in for Microsoft Visual Studio
    * SDK
    * Microsoft Visual Studio
 * Steps to reproduce
