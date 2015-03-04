@@ -1,6 +1,6 @@
 When you create an issue, there are several steps it may go through including assessment, fixing, testing, verification, and closure. Not all issues require the same steps. 
 
-## Creating Issues    
+## Creating issues    
 
 You must be signed in before you can submit an Issue.
 
