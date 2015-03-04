@@ -15,5 +15,5 @@ The current milestone that the Development team is working towards. When you cli
 To see the issues in a milestone:
 
 1. In the https://github.com/blackberry/VSPlugin repository, click **Issues**.
-2. On the left side of the page, click Milestones. 
+2. On the left side of the page, click **Milestones**. 
 3. Click the milestone you want to view.
