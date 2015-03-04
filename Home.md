@@ -1,7 +1,7 @@
-You can use the BlackBerry Native Plug-in for Microsoft Visual Studio to develop C and C++ applications that run on the BlackBerry 10 OS. The plug-in integrates with your Microsoft Visual Studio development environment. 
+You can use the BlackBerry Native Plug-in for Microsoft Visual Studio to develop C and C++ apps that run on the BlackBerry 10 OS. The plug-in integrates with your Microsoft Visual Studio development environment. 
 
 You should be familiar with the following:
-* Programming in C, C++, and C# or creating C, C++, and C# applications
+* Programming in C, C++, and C# or creating C, C++, and C# apps
 * The BlackBerry 10 Native SDK
 * GitHub
 * Building projects from GitHub
