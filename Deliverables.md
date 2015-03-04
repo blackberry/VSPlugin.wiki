@@ -4,5 +4,5 @@ A BlackBerry official release includes new functionality since the previous rele
 
 **Open Source build**
 
-BlackBerry provides external developers with a build script that can be used to build the Microsoft Visual Studio plug-in using the source in GitHub. See [README](https://github.com/blackberry/VSPlugin/blob/next/README.md).
+BlackBerry provides external developers with a build script that can be used to build the BlackBerry Native Plug-in for Microsoft Visual Studio using the source in GitHub. See [README](https://github.com/blackberry/VSPlugin/blob/next/README.md).
 
