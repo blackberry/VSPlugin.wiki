@@ -14,17 +14,17 @@ To create an issue:
 4. Click **Submit new issue**.
 
 Minimum requirements that must be provided:
-* Software version of
+* Software version of the following: 
    * BlackBerry Native Plug-in for Microsoft Visual Studio
    * SDK
    * Microsoft Visual Studio
-* Steps to reproduce
+* Steps required to reproduce the issue
 * Expected behavior
 * Actual behavior
 * User environment (OS version, device type, device OS version)
 * Project files (if possible)
 
-_Note_: If the minimum requirements to submit an issue are not provided, the issue is sent back to the Issue Originator to provide the missing information.
+_Note_: If the minimum requirements are not provided when submitting an issue, the issue is sent back to the Issue Originator to provide the missing information.
 
 ## Assessing issues 
 
