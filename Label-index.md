@@ -16,7 +16,7 @@ Marks an issue that requires documentation for the next release
 Marks an issue that is matched with an already known issue
 
 **Epic**  
-Marks a large user story that takes significant time to complete (for example, 3-4 weeks). An epic is any functionality that Product Management wants added to enhance the feature set of the application. Only Product Management should add an epic to the backlog or close an epic.
+Marks a large user story that takes significant time to complete (for example, 3-4 weeks). An epic is any functionality that Product Management wants added to enhance the feature set of the app. Only Product Management should add an epic to the backlog or close an epic.
 
 **External Dependency**  
 Marks an issue that is not in the plug-in but found in dependent software
@@ -67,7 +67,7 @@ Marks tasks that do not require testing from the Test team or can be tested only
 Marks tasks that are created by the Development team to indicate what should be tested for a feature or tasks for the Test team in general
 
 **User Story**  
-Marks any functionality that Product Management wants added to enhance the feature set of the application. A user story must have well defined end user benefits with clear testing criteria. Only Product Management should add a user story to the backlog or close a user story.
+Marks any functionality that Product Management wants added to enhance the feature set of the app. A user story must have well defined end user benefits with clear testing criteria. Only Product Management should add a user story to the backlog or close a user story.
 
 **Verification Failed** (Internal Use Only)   
 Marks an issue that the Test team has tested and has failed the criteria. The issue is returned to the Development team.
