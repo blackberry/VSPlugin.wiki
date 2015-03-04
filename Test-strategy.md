@@ -53,7 +53,7 @@ There are three levels of test coverage. The requirements for each level are as 
 * **Full Regression** (80% coverage): Limited Regression testing plus a set of extended functional Test Cases which are determined on a case by case basis
 
 ### Scope of testing
-The testing environment for MS Visual Studio 2010 consists of: 
+The testing environment for Microsoft Visual Studio 2010 consists of: 
 
 **Table 1: OS and device configurations**
 
