@@ -41,7 +41,7 @@ This project relies on Microsoft Visual Studio and its underlying structure (lik
 ### Risks
 No known risks.
 
-### Test Cases
+### Test cases
 Test Cases are used by the Test team to validate the features of the plug-in. Test Cases are created based on the acceptance criteria in each User Story. Each test case should validate one verification point. Each Test Case is reviewed and approved by the Development team to ensure that it is valid and verifies the appropriate point. 
 
 Test Cases are currently managed internally. 
@@ -112,7 +112,7 @@ When formal testing on a BlackBerry certified build is done, the focus is on:
 * New Feature testing (and adding any required test cases)
 * Regression testing
 
-### Regression Testing
+### Regression testing
 Regression testing must consist of a minimum of Sanity testing on each of the OS and Device configurations listed in Table 1: OS and device configurations and at least one full regression cycle on one of the OS and Device configurations.
 
 ### Release
