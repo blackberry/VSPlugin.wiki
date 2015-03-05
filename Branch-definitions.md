@@ -2,7 +2,7 @@ The following branches are available in the BlackBerry Native Plug-in for Micros
 
 **Master branch**
 
-The master branch contains the latest production release of the source code. This code is considered stable and is fully tested by the Test team. You can [download the binaries] (http://developer.blackberry.com/native/downloads/) from the Downloads page on the BlackBerry developer website.
+The master branch contains the latest production release of the source code. This code is considered stable and is fully tested by the Test team. You can [download the binaries] (http://developer.blackberry.com/native/downloads/) from the downloads page on the BlackBerry developer website.
 
 **Next branch**
 
