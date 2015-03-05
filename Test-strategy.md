@@ -25,7 +25,7 @@ Prior to release to external test users, all planned testing will be completed a
 
 * External beta releases:
  * No Priority 1 issues
- * Limited number of Priority 2 issues allowed per component according to Triage decision
+ * Limited number of Priority 2 issues allowed per component according to triage decisions
 * Gold releases:
  * No Priority 1 or Priority 2 issues
 
