@@ -33,7 +33,7 @@ Prior to release to external test users, all planned testing will be completed a
 An email is sent to internal BlackBerry stakeholders with a link to a summary of the testing results.
 
 ### Assumptions
-The plug-in is supported and tested only on Microsoft Visual Studio 2012 and 2013 running Windows 7 and 8.1.
+The plug-in is supported and tested only on Microsoft Visual Studio 2013 running Windows 7 and 8.1.
 
 ### Dependencies
 This project relies on Microsoft Visual Studio and its underlying structure (like GDB) for its operation. Some issues are beyond the scope of this project to fix and may require a patch or update from Microsoft at some point in the future.
@@ -42,15 +42,15 @@ This project relies on Microsoft Visual Studio and its underlying structure (lik
 No known risks.
 
 ### Test cases
-Test Cases are used by the Test team to validate the features of the plug-in. Test Cases are created based on the acceptance criteria in each User Story. Each test case should validate one verification point. Each Test Case is reviewed and approved by the Development team to ensure that it is valid and verifies the appropriate point. 
+Test cases are used by the test team to validate the features of the plug-in. Test cases are created based on the acceptance criteria in each user story. Each test case should validate one verification point. Each test case is reviewed and approved by the development team to ensure that it is valid and verifies the appropriate point. 
 
-Test Cases are currently managed internally. 
+Test cases are currently managed internally. 
 
 ### Test coverage
 There are three levels of test coverage. The requirements for each level are as follows:
 * **Sanity** (15% coverage): Install the plug-in, create a project, launch on a device and simulator, attach the debugger, hit a breakpoint, and step over
-* **Limited Regression** (50% coverage): Sanity testing plus a set of basic functional Test Cases from all areas which are determined on a case by case basis
-* **Full Regression** (80% coverage): Limited Regression testing plus a set of extended functional Test Cases which are determined on a case by case basis
+* **Limited regression** (50% coverage): Sanity testing plus a set of basic functional test cases from all areas which are determined on a case by case basis
+* **Full regression** (80% coverage): Limited regression testing plus a set of extended functional test cases which are determined on a case by case basis
 
 ### Scope of testing
 The testing environment for Microsoft Visual Studio 2010 consists of: 
@@ -113,7 +113,7 @@ When formal testing on a BlackBerry certified build is done, the focus is on:
 * Regression testing
 
 ### Regression testing
-Regression testing must consist of a minimum of Sanity testing on each of the OS and Device configurations listed in Table 1: OS and device configurations and at least one full regression cycle on one of the OS and Device configurations.
+Regression testing consists of a minimum of sanity testing on each of the OS and device configurations listed in Table 1: OS and device configurations and at least one full regression cycle on one of the OS and device configurations.
 
 ### Release
 If there are no [P1](https://github.com/blackberry/VSPlugin/wiki/Label-index) or [P2](https://github.com/blackberry/VSPlugin/wiki/Label-index) issues open on the build under testing, then the testing for each OS and device configuration passes and the test team recommends the release of the build. When all the required BlackBerry teams have contributed their recommendations, a senior BlackBerry executive signs off, and the build is posted externally.
