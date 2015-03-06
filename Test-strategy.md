@@ -105,7 +105,7 @@ The testing environment for Microsoft Visual Studio 2010 consists of:
 
 “N/A” indicates that the OS is not applicable to the device configuration.
 
-Note: There are several different versions of the PlayBook, Z10, Q10, and Q5 devices. Devices must be tested for different features, markets, and carriers. 
+Note: There are several different versions of the BlackBerry PlayBook tablet, BlackBerry Z10 smartphone, BlackBerry Q10 smartphone, and BlackBerry Q5 smartphone devices. Devices must be tested for different features, markets, and carriers. 
 
 When formal testing on a BlackBerry certified build is done, the focus is on:
 * Issue verification
