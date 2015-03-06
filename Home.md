@@ -8,8 +8,8 @@ You should be familiar with the following:
 
 ## Roles
 
-* **Development team**: This team is responsible for implementing requirements as defined by Product and Project Management and for fixing issues.
-* **Contributor**: A contributor is an external 3rd party who may contribute a fix to an issue or a new feature. These fixes/features are not integrated until reviewed by the Development team.
+* **Development team**: This team is responsible for implementing requirements as defined by product and project management and for fixing issues.
+* **Contributor**: A contributor is an external 3rd party who may contribute a fix to an issue or a new feature. These fixes/features are not integrated until reviewed by the development team.
 * **Test Team**: This team is responsible for testing official builds and verifying that issues have been fixed.
 * **Product Management**: This group is responsible for creating the roadmap for the project and assigning priority to issues and user stories.
 * **Issue Originator**: This person is responsible for identifying and logging issues.
