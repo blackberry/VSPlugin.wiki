@@ -5,7 +5,6 @@ You should be familiar with the following:
 * The BlackBerry 10 Native SDK
 * GitHub
 * Building projects from GitHub
-* Agile methodology
 
 ## Roles
 
