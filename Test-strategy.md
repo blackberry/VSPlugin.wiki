@@ -18,7 +18,7 @@ Standalone Windows installer for Windows as an executable file that conducts ins
 * BlackBerry official release build 
 * Development team testing of build completed
 * Development team testing results posted 
-* Release notes issued(listing new functionality, fixed issues, known issues, known limitations)
+* Release notes issued (listing new functionality, fixed issues, known issues, known limitations)
 
 ### Test exit criteria
 Prior to release to external test users, all planned testing will be completed and the defect status must comply with the following: 
